@@ -38,6 +38,16 @@ export const portfolioData = {
 
   experience: [
     {
+      role: "Frontend Engineer Intern",
+      company: "Zigguratss Artwork LLP",
+      period: "Feb 2026 – Apr 2026",
+      description: [
+        "Developed responsive UI using React.js and TailwindCSS, improving user experience and consistency.",
+        "Integrated REST APIs with frontend components for seamless data handling.",
+        "Improved performance through reusable components and optimized rendering.",
+      ],
+    },
+    {
       role: "Full Stack Web Developer Intern",
       company: "Null Classes",
       period: "July 2024 – August 2024",
@@ -79,69 +89,83 @@ export const portfolioData = {
   ],
 
   projects: [
-  {
-    id: "cpp-http-server",
-    title: "High-Performance HTTP Web Server in C++",
-    description:
-      "Architected a lightweight multithreaded HTTP server from scratch using C++ and BSD sockets. Implemented thread pools, WebSocket support, and foundational WebRTC signaling workflow while applying TCP/IP networking, RAII, STL, and memory-safe design principles.",
-    category: "systems",
-    tech: [
-      "C++",
-      "Multithreading",
-      "BSD Sockets",
-      "TCP/IP",
-      "WebSocket",
-      "WebRTC",
-      "STL",
-      "Linux",
-    ],
-    github: "https://github.com/Gaurav281/http_web_server", 
-    live: "",
-    image: "/projects/cpp_server.jpeg",
-  },
-  {
-    id: "twitter-platform",
-    title: "Twitter – Scalable Social Media Platform",
-    description:
-      "Built a full-stack Twitter-like social media platform using Node.js, GraphQL, Prisma ORM, PostgreSQL, and Supabase. Implemented Google OAuth 2.0 authentication, JWT session management, Redis caching, real-time tweet interactions, and scalable frontend using React, TypeScript, and TailwindCSS.",
-    category: "fullstack",
-    tech: [
-      "React",
-      "TypeScript",
-      "Node.js",
-      "GraphQL",
-      "Prisma ORM",
-      "PostgreSQL",
-      "Supabase",
-      "Redis",
-      "TailwindCSS",
-      "JWT",
-      "Google OAuth",
-    ],
-    github: "https://github.com/Gaurav281/Twitter",
-    live: "",
-    image: "/projects/twitter.png",
-  },
-  {
-    id: "openrouter-ai",
-    title: "OpenRouter AI Integration Platform",
-    description:
-      "Developed a scalable backend integration layer for OpenRouter API enabling dynamic large language model routing. Implemented asynchronous request handling, structured logging, rate limiting, and extensible architecture for future AI model integrations.",
-    category: "backend",
-    tech: [
-      "Node.js",
-      "Express",
-      "OpenRouter API",
-      "Asynchronous Programming",
-      "Rate Limiting",
-      "REST APIs",
-      "Logging",
-    ],
-    github: "https://github.com/Gaurav281/open_router",
-    live: "",
-    image: "/projects/open_router.png",
-  },
-],
+    {
+      id: "betzone-flutter",
+      title: "BetZone – Gaming & Betting Android App",
+      description:
+        "Built a cross-platform Android & web gaming application using Flutter and a Node.js/MongoDB backend. Implemented real-time WebSocket mini-games (Crash, Dice, Mines, Flip, HiLo, Wheel), wallet deposits and withdrawals, Telegram authentication, live bet feeds, leaderboards, and an admin panel.",
+      category: "mobile",
+      tech: [
+        "Flutter",
+        "Dart",
+        "Provider",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "WebSockets",
+        "JWT",
+      ],
+      github: "",
+      live: "https://betzone45.vercel.app/",
+      image: "/projects/betzone.png",
+    },
+    {
+      id: "tournament-mern",
+      title: "ArenaX – Gaming Tournament Platform",
+      description:
+        "Built a full-stack Free Fire & eSports tournament platform using the MERN stack with Google OAuth and JWT authentication. Implemented tournament registration, room management, Razorpay-integrated wallet and withdrawal workflows, leaderboards, spin & mini-game rewards, and an admin dashboard.",
+      category: "fullstack",
+      tech: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "Razorpay",
+        "Google OAuth",
+      ],
+      github: "",
+      live: "https://ffplay.vercel.app/",
+      image: "/projects/tournament.png",
+    },
+    {
+      id: "movies-react",
+      title: "StreamHub – Movie Discovery Website",
+      description:
+        "Developed a responsive movie and TV show discovery platform using React. Implemented real-time search, genre filtering, trending carousels, and detailed title views powered by third-party movie APIs with optimized rendering.",
+      category: "frontend",
+      tech: [
+        "React.js",
+        "JavaScript",
+        "Tailwind CSS",
+        "REST APIs",
+        "Swiper",
+      ],
+      github: "",
+      live: "https://gmovie.netlify.app/",
+      image: "/projects/movies.png",
+    },
+    {
+      id: "ecommerce-mern",
+      title: "E-commerce Platform – Online Shopping System",
+      description:
+        "Built a full-stack e-commerce web application using the MERN stack with product browsing, category filtering, shopping cart, and order management. Implemented authentication, role-based access control, payment integration, and an admin dashboard for managing products, users, and orders.",
+      category: "fullstack",
+      tech: [
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "JWT",
+        "Tailwind CSS",
+        "REST APIs",
+      ],
+      github: "",
+      live: "",
+      image: "/projects/ecommerce.jpg",
+    },
+  ],
 
   skills: [
     { name: "React.js", level: 85 },

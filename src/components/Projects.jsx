@@ -54,7 +54,7 @@ const Projects = () => {
           initial="hidden"
           whileInView="visible"
           viewport={{ once: true }}
-          className="grid sm:grid-cols-2 lg:grid-cols-3 gap-10"
+          className="grid sm:grid-cols-2 gap-10 max-w-5xl mx-auto"
         >
           {projects.map((project) => (
             <motion.div
@@ -78,15 +78,17 @@ const Projects = () => {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/10 to-transparent" />
 
                   {/* Live Button */}
-                  <a
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="absolute bottom-4 right-4 flex items-center gap-2 px-4 py-2 bg-white/90 dark:bg-slate-900/90 backdrop-blur rounded-lg text-sm font-medium text-slate-900 dark:text-white hover:bg-white dark:hover:bg-slate-900 transition"
-                  >
-                    <FaExternalLinkAlt size={14} />
-                    Live
-                  </a>
+                  {project.live && (
+                    <a
+                      href={project.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="absolute bottom-4 right-4 flex items-center gap-2 px-4 py-2 bg-white/90 dark:bg-slate-900/90 backdrop-blur rounded-lg text-sm font-medium text-slate-900 dark:text-white hover:bg-white dark:hover:bg-slate-900 transition"
+                    >
+                      <FaExternalLinkAlt size={14} />
+                      Live
+                    </a>
+                  )}
                 </div>
 
                 {/* Content */}
@@ -112,31 +114,39 @@ const Projects = () => {
                   </p>
 
                   {/* Links */}
-                  <div className="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
-                    >
-                      <span className="p-2 rounded-lg bg-slate-100 dark:bg-slate-700">
-                        <FaGithub />
-                      </span>
-                      <span className="text-sm font-medium">Code</span>
-                    </a>
+                  {(project.github || project.live) && (
+                    <div className="flex items-center justify-between pt-4 border-t border-slate-100 dark:border-slate-700">
+                      {project.github ? (
+                        <a
+                          href={project.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center gap-2 text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
+                        >
+                          <span className="p-2 rounded-lg bg-slate-100 dark:bg-slate-700">
+                            <FaGithub />
+                          </span>
+                          <span className="text-sm font-medium">Code</span>
+                        </a>
+                      ) : (
+                        <span />
+                      )}
 
-                    <a
-                      href={project.live}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="flex items-center gap-2 text-slate-700 dark:text-slate-300 hover:text-purple-600 dark:hover:text-purple-400 transition"
-                    >
-                      <span className="p-2 rounded-lg bg-slate-100 dark:bg-slate-700">
-                        <FaExternalLinkAlt />
-                      </span>
-                      <span className="text-sm font-medium">Demo</span>
-                    </a>
-                  </div>
+                      {project.live && (
+                        <a
+                          href={project.live}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center gap-2 text-slate-700 dark:text-slate-300 hover:text-purple-600 dark:hover:text-purple-400 transition"
+                        >
+                          <span className="p-2 rounded-lg bg-slate-100 dark:bg-slate-700">
+                            <FaExternalLinkAlt />
+                          </span>
+                          <span className="text-sm font-medium">Demo</span>
+                        </a>
+                      )}
+                    </div>
+                  )}
                 </div>
               </div>
             </motion.div>

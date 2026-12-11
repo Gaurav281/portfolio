@@ -152,7 +152,7 @@ const About = () => {
 
               {experience.map((exp, index) => (
                 <div key={index} className="mb-6 last:mb-0">
-                  <div className="flex justify-between items-center mb-3">
+                  <div className="flex flex-wrap justify-between items-start gap-2 mb-3">
                     <div>
                       <h4 className="font-semibold text-slate-900 dark:text-white">
                         {exp.role}
@@ -161,7 +161,7 @@ const About = () => {
                         {exp.company}
                       </p>
                     </div>
-                    <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 text-purple-600 dark:text-purple-400">
+                    <span className="text-xs px-3 py-1 rounded-full bg-purple-500/10 text-purple-600 dark:text-purple-400 whitespace-nowrap">
                       {exp.period}
                     </span>
                   </div>
@@ -172,7 +172,7 @@ const About = () => {
                         key={i}
                         className="flex gap-2 text-sm text-slate-600 dark:text-slate-300"
                       >
-                        <FaStar className="text-yellow-500 mt-1" size={12} />
+                        <FaStar className="text-yellow-500 mt-1 shrink-0" size={12} />
                         {item}
                       </li>
                     ))}
